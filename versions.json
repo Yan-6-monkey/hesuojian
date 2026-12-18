@@ -1,0 +1,191 @@
+[
+  {
+    "stage": "初稿",
+    "original": "何所见.html",
+    "path": "versions/prototype.html",
+    "bytes": 603990,
+    "sha256": "010858dd747795e8547a7a2ea7e237cd8be1e12624830f560c4ef0ee7130a94e"
+  },
+  {
+    "stage": "V01",
+    "original": "何所见-主页01.html",
+    "path": "versions/v01.html",
+    "bytes": 76594,
+    "sha256": "01d5f4f6ea7720d6b7788e85140fe7bc597744cf078868f5a00af10c802c6227"
+  },
+  {
+    "stage": "V02",
+    "original": "何所见-主页02.html",
+    "path": "versions/v02.html",
+    "bytes": 15607,
+    "sha256": "f0eca4c702c69e7938248728285fab4ddcf660926e2bb7cfa8704dbb772388c7"
+  },
+  {
+    "stage": "V03",
+    "original": "何所见-主页03.html",
+    "path": "versions/v03.html",
+    "bytes": 16922,
+    "sha256": "3ad6d3e96f59caf19b69706c111397099a2f809bae50b46fbf35b29c18df8f99"
+  },
+  {
+    "stage": "V04",
+    "original": "何所见-主页04.html",
+    "path": "versions/v04.html",
+    "bytes": 19923,
+    "sha256": "d0e52b4834332884a442f8d36a2ddf923912f55224f354d09bf8c068f6da4194"
+  },
+  {
+    "stage": "V05",
+    "original": "何所见-主页05.html",
+    "path": "versions/v05.html",
+    "bytes": 21463,
+    "sha256": "f727dc51c3a9e5c838661d3a320d0eedfac3f2bc6eabcad727e41ad7ddd755b0"
+  },
+  {
+    "stage": "V06",
+    "original": "何所见-互动绘本06.html",
+    "path": "versions/v06.html",
+    "bytes": 59396,
+    "sha256": "243b5d82957fcdc16d5bd603ed2c3363766190a18659263717e01a7f34c37065"
+  },
+  {
+    "stage": "V07",
+    "original": "何所见-互动绘本07.html",
+    "path": "versions/v07.html",
+    "bytes": 71505,
+    "sha256": "85e1248af51a971c7aeea01a742929b63d313b276390c5ac33491e8e857635b4"
+  },
+  {
+    "stage": "V08",
+    "original": "何所见-互动绘本08.html",
+    "path": "versions/v08.html",
+    "bytes": 73922,
+    "sha256": "7b5e9524333dd694b9cb0185709059a4fd5759bb4504a3c575a17428275a14a2"
+  },
+  {
+    "stage": "V09",
+    "original": "何所见-竖屏绘本09.html",
+    "path": "versions/v09.html",
+    "bytes": 84910,
+    "sha256": "7f791b3138ed79ecd3b3af6b041dfe046a432935496cbbe32d21ba041f283f49"
+  },
+  {
+    "stage": "V10",
+    "original": "何所见-人物绘本10.html",
+    "path": "versions/v10.html",
+    "bytes": 104282,
+    "sha256": "4c24bec6674f9e85a0d24ac0ece58f449ce30595c8ac2e25e3b72ad5d8432f62"
+  },
+  {
+    "stage": "V11",
+    "original": "何所见-人物拾句11.html",
+    "path": "versions/v11.html",
+    "bytes": 792702,
+    "sha256": "035257820a9608062cdbcbeb347597aacfc09463621098b64ad102ec1de04fcc"
+  },
+  {
+    "stage": "V12",
+    "original": "何所见-曲水雅集12.html",
+    "path": "versions/v12.html",
+    "bytes": 2538902,
+    "sha256": "0fb01ef2a8352149bb6d0095aa060adfa26780cf09edd0c7d58870cbf34f3456"
+  },
+  {
+    "stage": "V13",
+    "original": "何所见-曲水雅集13.html",
+    "path": "versions/v13.html",
+    "bytes": 2539754,
+    "sha256": "e02e8da7af47897044705cdd2252a0635db40da8b4d68f65d632298858a0b97a"
+  },
+  {
+    "stage": "V15",
+    "original": "何所见-神骏15.html",
+    "path": "versions/v15.html",
+    "bytes": 2606032,
+    "sha256": "acd429d7854d64afe9a3140716c25fb6615055fbfdbddec730257ff8b3d7f6fb"
+  },
+  {
+    "stage": "V16",
+    "original": "何所见-各有所见16.html",
+    "path": "versions/v16.html",
+    "bytes": 2624504,
+    "sha256": "1e39d45e358f80ad6071400777942c52f958586c846984dce1760337c61a19eb"
+  },
+  {
+    "stage": "V17",
+    "original": "何所见-人物谱17.html",
+    "path": "versions/v17.html",
+    "bytes": 2768332,
+    "sha256": "f0ee5cfb76330a79b9c6605c41614a6533f2f32e4a7d0f84b727a5daf414ad00"
+  },
+  {
+    "stage": "V18",
+    "original": "何所见-人物拾事18.html",
+    "path": "versions/v18.html",
+    "bytes": 2866463,
+    "sha256": "b3cafb73512a438711f0b97a2daf2cf26682914eeca22bdea9cecb9a2a478f94"
+  },
+  {
+    "stage": "V19",
+    "original": "何所见-两王与谢家19.html",
+    "path": "versions/v19.html",
+    "bytes": 2893573,
+    "sha256": "879706f96cb5b26d210318fd06bf0b190d4813083d260e99845b46f36605dc2c"
+  },
+  {
+    "stage": "V20",
+    "original": "何所见-支道林拾遗20.html",
+    "path": "versions/v20.html",
+    "bytes": 2894684,
+    "sha256": "c26907fb0c5bfa7b879c8dd0b81bf3db66c0d5347f32d95ea117c0f2c307c377"
+  },
+  {
+    "stage": "V21",
+    "original": "何所见-五人交游21.html",
+    "path": "versions/v21.html",
+    "bytes": 2904071,
+    "sha256": "dce9a6927c957eac3a0870523c9309f0e5dad749db8fb59ffefa99da4cf9e9e1"
+  },
+  {
+    "stage": "V22",
+    "original": "何所见-随图小注22.html",
+    "path": "versions/v22.html",
+    "bytes": 2986434,
+    "sha256": "51564783ab863c6cd454a8b1e16ff0b4ac134ed25de6ce58d62cc5126a159198"
+  },
+  {
+    "stage": "V23",
+    "original": "何所见-篇末与存卷23.html",
+    "path": "versions/v23.html",
+    "bytes": 2991337,
+    "sha256": "b57c1fde963d629b9f9e02d9d786be0be14e641e189a2fe957098a11ed2999c5"
+  },
+  {
+    "stage": "V24",
+    "original": "何所见-雅集藏帖24.html",
+    "path": "versions/v24.html",
+    "bytes": 3021742,
+    "sha256": "4f48720f67c9d228c978b740dd0a6796bf76c52afd130eb92276f1cad011c102"
+  },
+  {
+    "stage": "V25",
+    "original": "何所见-曲水流觞25.html",
+    "path": "versions/v25.html",
+    "bytes": 3029436,
+    "sha256": "ee33c1fca3cc7bced2637649437726dd9e500bea98718b8ca051b79c8a19afb2"
+  },
+  {
+    "stage": "V26",
+    "original": "何所见-曲水浮盏26.html",
+    "path": "versions/v26.html",
+    "bytes": 3037182,
+    "sha256": "ae1cb0856acd6616172b1ae8037222948a76f3847f2a55078c9c3b8573a19644"
+  },
+  {
+    "stage": "V27",
+    "original": "何所见-风动旧柳27.html",
+    "path": "index.html",
+    "bytes": 3037839,
+    "sha256": "c92729a67fc945e96816bc7b05ffcf672db10a5c59931d9195337fdec2dca3dc"
+  }
+]
